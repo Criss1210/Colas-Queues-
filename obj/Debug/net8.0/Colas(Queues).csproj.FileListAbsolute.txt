@@ -1,0 +1,14 @@
+C:\Users\User\Documents\Estructura de Datos\Colas(Queues)\Colas(Queues)\bin\Debug\net8.0\Colas(Queues).exe
+C:\Users\User\Documents\Estructura de Datos\Colas(Queues)\Colas(Queues)\bin\Debug\net8.0\Colas(Queues).deps.json
+C:\Users\User\Documents\Estructura de Datos\Colas(Queues)\Colas(Queues)\bin\Debug\net8.0\Colas(Queues).runtimeconfig.json
+C:\Users\User\Documents\Estructura de Datos\Colas(Queues)\Colas(Queues)\bin\Debug\net8.0\Colas(Queues).dll
+C:\Users\User\Documents\Estructura de Datos\Colas(Queues)\Colas(Queues)\bin\Debug\net8.0\Colas(Queues).pdb
+C:\Users\User\Documents\Estructura de Datos\Colas(Queues)\Colas(Queues)\obj\Debug\net8.0\Colas(Queues).GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\Documents\Estructura de Datos\Colas(Queues)\Colas(Queues)\obj\Debug\net8.0\Colas(Queues).AssemblyInfoInputs.cache
+C:\Users\User\Documents\Estructura de Datos\Colas(Queues)\Colas(Queues)\obj\Debug\net8.0\Colas(Queues).AssemblyInfo.cs
+C:\Users\User\Documents\Estructura de Datos\Colas(Queues)\Colas(Queues)\obj\Debug\net8.0\Colas(Queues).csproj.CoreCompileInputs.cache
+C:\Users\User\Documents\Estructura de Datos\Colas(Queues)\Colas(Queues)\obj\Debug\net8.0\Colas(Queues).dll
+C:\Users\User\Documents\Estructura de Datos\Colas(Queues)\Colas(Queues)\obj\Debug\net8.0\refint\Colas(Queues).dll
+C:\Users\User\Documents\Estructura de Datos\Colas(Queues)\Colas(Queues)\obj\Debug\net8.0\Colas(Queues).pdb
+C:\Users\User\Documents\Estructura de Datos\Colas(Queues)\Colas(Queues)\obj\Debug\net8.0\Colas(Queues).genruntimeconfig.cache
+C:\Users\User\Documents\Estructura de Datos\Colas(Queues)\Colas(Queues)\obj\Debug\net8.0\ref\Colas(Queues).dll
